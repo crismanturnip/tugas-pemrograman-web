@@ -1,0 +1,4 @@
+.venv/
+P11/starter/.venv/
+P11/starter/__pycache__/
+*.pyc
